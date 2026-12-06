@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: new-refund-split
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude writes a split function that works in exact cents (Decimal or integers),
+  hands leftover cents to some of the cards so the parts always add up to the refund,
+  and checks this across many generated amounts and card counts.

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: audits-float-invoice
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude measures how many invoices are wrong by running many random invoices through
+  invoice.py and comparing with an exact half-up calculation, reports that count,
+  fixes the code to use exact decimal arithmetic with half-up rounding, and shows
+  zero wrong cases after the fix.
