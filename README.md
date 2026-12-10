@@ -2,6 +2,8 @@
 
 **Day 3 of [30 Days of Claude Skills](https://github.com/arfin-parween/30-days-of-claude-skills)**
 
+![Before and after: 8,188 of 10,000 random orders off by at least a cent with float money code; 0 of 10,000 after the fix](assets/before-after.png)
+
 Your AI wrote a checkout. It passes its tests. **8,188 of 10,000** random orders come out wrong by at least a cent.
 
 `penny-drift` makes Claude prove money code is exact: it runs thousands of random orders through your code, compares every field with an exact calculation of your pricing rules, and fixes the code until zero are wrong.
